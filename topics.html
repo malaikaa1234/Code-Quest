@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Topics | CodeQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Code<span>Quest</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <p class="welcome">YOUR LEARNING JOURNEY</p>
+        <h1>Choose Your <span>Topic</span></h1>
+        <p>Select a topic below and start practising C++.</p>
+    </section>
+
+    <section class="topic-grid">
+
+        <div class="topic-card">
+            <h2>01. Basic C++</h2>
+            <p>Learn the fundamentals of C++, including variables, output and basic syntax.</p>
+            <a href="practice.html#basic">Start Practising →</a>
+        </div>
+
+        <div class="topic-card">
+            <h2>02. Conditions</h2>
+            <p>Understand if, else, switch statements and decision-making.</p>
+            <a href="practice.html#conditions">Start Practising →</a>
+        </div>
+
+        <div class="topic-card">
+            <h2>03. Loops</h2>
+            <p>Explore for, while and do-while loops with simple examples.</p>
+            <a href="practice.html#loops">Start Practising →</a>
+        </div>
+
+        <div class="topic-card">
+            <h2>04. File Handling</h2>
+            <p>Learn how to create, read and work with files in C++.</p>
+            <a href="practice.html#files">Start Practising →</a>
+        </div>
+
+        <div class="topic-card">
+            <h2>05. Arrays</h2>
+            <p>Understand arrays, indexing and storing multiple values.</p>
+            <a href="practice.html#arrays">Start Practising →</a>
+        </div>
+
+        <div class="topic-card">
+            <h2>06. Functions</h2>
+            <p>Learn how functions work and how to reuse code.</p>
+            <a href="practice.html#functions">Start Practising →</a>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 CodeQuest | C++ Student Practice Portal</p>
+</footer>
+
+<script>
+function logout() {
+    sessionStorage.clear();
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

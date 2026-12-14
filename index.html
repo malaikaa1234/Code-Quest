@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest | C++ Practice Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Code<span>Quest</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO CODEQUEST</p>
+
+            <h1>Learn C++.<br>
+                Practice More.<br>
+                <span>Code Better.</span>
+            </h1>
+
+            <p class="hero-description">
+                A simple learning platform designed to help students
+                understand C++ programming through easy topics and
+                multiple-choice questions.
+            </p>
+
+            <div class="features">
+                <div>6 Learning Topics</div>
+                <div>48 Practice Questions</div>
+                <div>Beginner Friendly</div>
+            </div>
+        </div>
+
+        <div class="login-card">
+            <h2>Student Login</h2>
+            <p class="login-description">
+                Enter your university roll number and password
+                to access the practice portal.
+            </p>
+
+            <form id="loginForm">
+
+                <label for="rollNumber">Roll Number</label>
+                <input
+                    type="text"
+                    id="rollNumber"
+                    placeholder="Enter your roll number"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">Login to CodeQuest</button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+            <p class="login-note">
+                Authorized students only
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 CodeQuest | C++ Student Practice Portal</p>
+    </footer>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

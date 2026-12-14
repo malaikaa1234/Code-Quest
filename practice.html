@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Practice | CodeQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Code<span>Quest</span></div>
+    <nav>
+        <a href="topics.html">Topics</a>
+        <a href="about.html">About</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <p class="welcome">TEST YOUR KNOWLEDGE</p>
+        <h1>C++ <span>Practice</span></h1>
+        <p>Choose a question, think about your answer and reveal the correct option.</p>
+    </section>
+
+    <section id="basic" class="practice-section">
+        <h2>01. Basic C++</h2>
+
+        <div class="question">
+            <p>1. Who developed C++?</p>
+            <p>A. Dennis Ritchie | B. Bjarne Stroustrup | C. James Gosling | D. Guido van Rossum</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. Bjarne Stroustrup</p></details>
+        </div>
+
+        <div class="question">
+            <p>2. Which command is used to display output?</p>
+            <p>A. cin | B. cout | C. input | D. print</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. cout</p></details>
+        </div>
+
+        <div class="question">
+            <p>3. Which data type stores whole numbers?</p>
+            <p>A. float | B. char | C. int | D. string</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: C. int</p></details>
+        </div>
+
+        <div class="question">
+            <p>4. Which symbol ends a C++ statement?</p>
+            <p>A. : | B. ; | C. , | D. .</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. Semicolon (;)</p></details>
+        </div>
+
+        <div class="question">
+            <p>5. Which command is used to take input?</p>
+            <p>A. cout | B. cin | C. return | D. endl</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. cin</p></details>
+        </div>
+
+        <div class="question">
+            <p>6. Which header file is commonly used for input and output?</p>
+            <p>A. string | B. iostream | C. cmath | D. fstream</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. iostream</p></details>
+        </div>
+
+        <div class="question">
+            <p>7. Which data type stores a single character?</p>
+            <p>A. int | B. char | C. float | D. bool</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. char</p></details>
+        </div>
+
+        <div class="question">
+            <p>8. What is used to add a comment on one line?</p>
+            <p>A. // | B. ## | C. ** | D. &lt;!--</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. //</p></details>
+        </div>
+    </section>
+
+    <section id="conditions" class="practice-section">
+        <h2>02. Conditions</h2>
+
+        <div class="question">
+            <p>1. Which statement is used for decision-making?</p>
+            <p>A. for | B. if | C. cout | D. return</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. if</p></details>
+        </div>
+
+        <div class="question">
+            <p>2. Which keyword executes when an if condition is false?</p>
+            <p>A. else | B. break | C. continue | D. switch</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. else</p></details>
+        </div>
+
+        <div class="question">
+            <p>3. Which operator checks equality?</p>
+            <p>A. = | B. == | C. != | D. &gt;</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. ==</p></details>
+        </div>
+
+        <div class="question">
+            <p>4. Which statement is useful for multiple fixed choices?</p>
+            <p>A. while | B. switch | C. do | D. cout</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. switch</p></details>
+        </div>
+
+        <div class="question">
+            <p>5. Which keyword stops a switch case?</p>
+            <p>A. stop | B. exit | C. break | D. end</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: C. break</p></details>
+        </div>
+
+        <div class="question">
+            <p>6. What is the result of 10 &gt; 5?</p>
+            <p>A. False | B. True | C. 0 | D. Error</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. True</p></details>
+        </div>
+
+        <div class="question">
+            <p>7. Which operator means NOT equal?</p>
+            <p>A. == | B. != | C. &lt;= | D. =</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. !=</p></details>
+        </div>
+
+        <div class="question">
+            <p>8. What does an if statement check?</p>
+            <p>A. A condition | B. A file | C. A function name | D. A comment</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. A condition</p></details>
+        </div>
+    </section>
+
+    <section id="loops" class="practice-section">
+        <h2>03. Loops</h2>
+
+        <div class="question">
+            <p>1. Which loop is commonly used when the number of repetitions is known?</p>
+            <p>A. for | B. switch | C. if | D. return</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. for</p></details>
+        </div>
+
+        <div class="question">
+            <p>2. Which loop checks its condition before execution?</p>
+            <p>A. do-while | B. while | C. Both A and B | D. None</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. while</p></details>
+        </div>
+
+        <div class="question">
+            <p>3. Which loop executes at least once?</p>
+            <p>A. for | B. while | C. do-while | D. None</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: C. do-while</p></details>
+        </div>
+
+        <div class="question">
+            <p>4. Which keyword exits a loop?</p>
+            <p>A. skip | B. break | C. return | D. repeat</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. break</p></details>
+        </div>
+
+        <div class="question">
+            <p>5. Which part updates a for loop variable?</p>
+            <p>A. Initialization | B. Condition | C. Update expression | D. Body</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: C. Update expression</p></details>
+        </div>
+
+        <div class="question">
+            <p>6. What happens if a loop condition never becomes false?</p>
+            <p>A. It stops | B. It may run forever | C. It skips | D. It gives zero</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. It may run forever</p></details>
+        </div>
+
+        <div class="question">
+            <p>7. How many times does a loop run from i=1 to i=5 with i++?</p>
+            <p>A. 4 | B. 5 | C. 6 | D. 1</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. 5</p></details>
+        </div>
+
+        <div class="question">
+            <p>8. Which keyword skips the current loop iteration?</p>
+            <p>A. break | B. continue | C. stop | D. switch</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. continue</p></details>
+        </div>
+    </section>
+
+    <section id="files" class="practice-section">
+        <h2>04. File Handling</h2>
+
+        <div class="question">
+            <p>1. Which header file is used for file handling?</p>
+            <p>A. iostream | B. fstream | C. string | D. cmath</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. fstream</p></details>
+        </div>
+
+        <div class="question">
+            <p>2. Which class is used to write data into a file?</p>
+            <p>A. ifstream | B. ofstream | C. cin | D. cout</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. ofstream</p></details>
+        </div>
+
+        <div class="question">
+            <p>3. Which class is used to read from a file?</p>
+            <p>A. ofstream | B. ifstream | C. ostream | D. cout</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. ifstream</p></details>
+        </div>
+
+        <div class="question">
+            <p>4. Which function closes a file?</p>
+            <p>A. stop() | B. close() | C. end() | D. finish()</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. close()</p></details>
+        </div>
+
+        <div class="question">
+            <p>5. Which function opens a file?</p>
+            <p>A. open() | B. start() | C. read() | D. begin()</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. open()</p></details>
+        </div>
+
+        <div class="question">
+            <p>6. What is the purpose of file handling?</p>
+            <p>A. Drawing | B. Storing and reading data | C. Playing music | D. Formatting text</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. Storing and reading data</p></details>
+        </div>
+
+        <div class="question">
+            <p>7. Which stream is used for both reading and writing?</p>
+            <p>A. fstream | B. cin | C. cout | D. if</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. fstream</p></details>
+        </div>
+
+        <div class="question">
+            <p>8. What should you do after finishing file operations?</p>
+            <p>A. Delete the program | B. Close the file | C. Restart the computer | D. Remove the header</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. Close the file</p></details>
+        </div>
+    </section>
+
+    <section id="arrays" class="practice-section">
+        <h2>05. Arrays</h2>
+
+        <div class="question">
+            <p>1. What is an array?</p>
+            <p>A. A collection of same-type elements | B. A loop | C. A function | D. A condition</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. A collection of same-type elements</p></details>
+        </div>
+
+        <div class="question">
+            <p>2. What is the first index of a C++ array?</p>
+            <p>A. 1 | B. 0 | C. -1 | D. 2</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. 0</p></details>
+        </div>
+
+        <div class="question">
+            <p>3. How do you declare an integer array of size 5?</p>
+            <p>A. int a; | B. int a[5]; | C. array int 5; | D. a[5] int;</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. int a[5];</p></details>
+        </div>
+
+        <div class="question">
+            <p>4. What is the last index of an array of size 5?</p>
+            <p>A. 5 | B. 4 | C. 6 | D. 1</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. 4</p></details>
+        </div>
+
+        <div class="question">
+            <p>5. Which loop is commonly used to access array elements?</p>
+            <p>A. for | B. switch | C. if | D. break</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. for</p></details>
+        </div>
+
+        <div class="question">
+            <p>6. What is a two-dimensional array?</p>
+            <p>A. A single variable | B. An array with rows and columns | C. A function | D. A condition</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. An array with rows and columns</p></details>
+        </div>
+
+        <div class="question">
+            <p>7. Which brackets are used to access array elements?</p>
+            <p>A. () | B. {} | C. [] | D. &lt;&gt;</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: C. []</p></details>
+        </div>
+
+        <div class="question">
+            <p>8. Can an array store multiple values?</p>
+            <p>A. Yes | B. No | C. Only one | D. None</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. Yes</p></details>
+        </div>
+    </section>
+
+    <section id="functions" class="practice-section">
+        <h2>06. Functions</h2>
+
+        <div class="question">
+            <p>1. What is a function?</p>
+            <p>A. A reusable block of code | B. A variable | C. An array | D. A file</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. A reusable block of code</p></details>
+        </div>
+
+        <div class="question">
+            <p>2. Which keyword is used when a function returns no value?</p>
+            <p>A. int | B. void | C. return | D. char</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. void</p></details>
+        </div>
+
+        <div class="question">
+            <p>3. What is a function call?</p>
+            <p>A. Defining a variable | B. Executing a function | C. Ending a loop | D. Creating an array</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. Executing a function</p></details>
+        </div>
+
+        <div class="question">
+            <p>4. Which keyword sends a value back from a function?</p>
+            <p>A. cout | B. return | C. break | D. continue</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: B. return</p></details>
+        </div>
+
+        <div class="question">
+            <p>5. What are parameters?</p>
+            <p>A. Values accepted by a function | B. Loops | C. Comments | D. Files</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. Values accepted by a function</p></details>
+        </div>
+
+        <div class="question">
+            <p>6. What is a local variable?</p>
+            <p>A. A variable declared inside a function or block | B. A global file | C. A loop | D. A header</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. A variable declared inside a function or block</p></details>
+        </div>
+
+        <div class="question">
+            <p>7. Why are functions useful?</p>
+            <p>A. They make code reusable | B. They remove all variables | C. They stop programs | D. They replace arrays</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. They make code reusable</p></details>
+        </div>
+
+        <div class="question">
+            <p>8. What is a function definition?</p>
+            <p>A. The actual code of a function | B. A comment | C. A loop condition | D. A file name</p>
+            <details><summary>Show Answer</summary><p>Correct Answer: A. The actual code of a function</p></details>
+        </div>
+    </section>
+
+    <a href="topics.html" class="back-link">← Back to Topics</a>
+
+</main>
+
+<footer>
+    <p>© 2026 CodeQuest | C++ Student Practice Portal</p>
+</footer>
+
+<script>
+if (sessionStorage.getItem("codequestLoggedIn") !== "true") {
+    window.location.href = "index.html";
+}
+
+function logout() {
+    sessionStorage.clear();
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
